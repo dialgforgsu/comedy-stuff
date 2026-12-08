@@ -1,7 +1,6 @@
 {
- "lastDigest": "2026-11-24",
+ "lastDigest": "2026-12-08",
  "festivalIds": [
-  "impulsez",
   "impro-invention-2026",
   "improv-festivus",
   "sf-sketchfest",
@@ -15,6 +14,7 @@
   "impro-amsterdam",
   "women-are-funny-festival",
   "idaho-improvathon-festival",
+  "fik-festiwal",
   "torn-hamburg-impro-festival",
   "playground-comedy-festival",
   "third-coast-improv-fest",
@@ -39,6 +39,7 @@
   "yes-ann-improv-fest",
   "midsummer-comedy-fest",
   "brisbane-improv-festival",
+  "athens-comedy-fest",
   "phit-phest-2026",
   "comedy-film-fest-2027"
  ],
@@ -80,13 +81,16 @@
   "improvandcomedyinstructor|athletesglobal",
   "actorfacilitator|cunyresearchfoundation",
   "triviagameseventhost|coursehorse",
-  "springinternshipcomedymanagement|artisangroupentertainment",
+  "assistanttopartnercomedytouring|unitedtalentagency",
+  "comedyfestivaloperationsassociate|southbysouthwest",
+  "talentmanager8212comedyampcommercialvo|pinkhammerentertainment",
+  "videoeditordrybarcomedy|angelstudios",
+  "assistantmusicandcomedytouring|caa",
+  "executiveassistantinmusicandcomedytouring|caa",
+  "oncameratiktokcomedycreator|questify",
   "operationssupervisor|cobbscomedy",
   "interntalentdiscoveryhorrorampcomedy|sobinifilms",
-  "assistantcomedytouring|caa",
   "comedytourmarketingdirector|livenation",
-  "musicandcomedybookingassistant|caa",
-  "managerbusinessamplegalaffairsoriginalcomedyformats|netflix",
-  "executiveassistantinmusicandcomedytouring|caa"
+  "musicandcomedybookingassistant|caa"
  ]
 }
