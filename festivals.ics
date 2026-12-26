@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:sf-sketchfest-event-2027-01-14@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270201
 SUMMARY:SF Sketchfest
@@ -16,499 +16,8 @@ DESCRIPTION:Details: https://sfsketchfest.com/
 LOCATION:San Francisco\, CA
 END:VEVENT
 BEGIN:VEVENT
-UID:wasatch-improv-festival-event-2027-01-21@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270124
-SUMMARY:Wasatch Improv Festival
-DESCRIPTION:Details: https://www.wasatchimprov.com/
-LOCATION:West Jordan\, UT
-END:VEVENT
-BEGIN:VEVENT
-UID:steelstacks-improv-comedy-festival-event-2027-01-22@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270125
-SUMMARY:SteelStacks Improv Comedy Festival
-DESCRIPTION:Details: https://www.artsquest.org/festivals/more-festivals-an
- d-experiences/steelstacks-improv-comedy-festival/
-LOCATION:Bethlehem\, PA
-END:VEVENT
-BEGIN:VEVENT
-UID:the-heat-event-2027-01-26@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270201
-SUMMARY:The Heat: An International Improv Comedy Showcase
-DESCRIPTION:Details: https://theimprovcentre.ca/the-heat/
-LOCATION:Vancouver\, British Columbia\, Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:oxford-improv-festival-event-2027-01-27@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270201
-SUMMARY:Oxford Improv Festival
-DESCRIPTION:Details: https://oxfordimprovfest.com/
-LOCATION:Oxford\, United Kingdom
-END:VEVENT
-BEGIN:VEVENT
-UID:last-word-comedy-festival-event-2027-01-28@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270201
-SUMMARY:The Last Word Comedy Festival
-DESCRIPTION:Details: https://www.lastwordfestival.com/submit
-LOCATION:Williamsburg\, VA
-END:VEVENT
-BEGIN:VEVENT
-UID:edinburgh-international-improv-festival-event-2027-02-04@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270208
-SUMMARY:Edinburgh International Improv Festival
-DESCRIPTION:Details: https://www.edimprovfest.com/apply
-LOCATION:Edinburgh\, Scotland\, UK
-END:VEVENT
-BEGIN:VEVENT
-UID:espontaneo-event-2027-02-19@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270301
-SUMMARY:ESPONTÂNEO
-DESCRIPTION:Details: https://www.espontaneo.pt/
-LOCATION:Sintra\, Portugal
-END:VEVENT
-BEGIN:VEVENT
-UID:sonoran-all-valley-improv-fest-event-2027-02-19@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270222
-SUMMARY:Sonoran All-Valley Improv (SAVI) Fest
-DESCRIPTION:Details: https://savifest.com/
-LOCATION:Mesa\, AZ
-END:VEVENT
-BEGIN:VEVENT
-UID:impro-amsterdam-event-2027-02-20@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270228
-SUMMARY:IMPRO Amsterdam
-DESCRIPTION:Details: https://www.impro-amsterdam.nl
-LOCATION:Amsterdam\, Netherlands
-END:VEVENT
-BEGIN:VEVENT
-UID:women-are-funny-festival-event-2027-03-03@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270308
-SUMMARY:Women Are Funny Festival
-DESCRIPTION:Details: https://www.amsterdamcomedystudio.nl/womenarefunnyfes
- tival
-LOCATION:Amsterdam\, Netherlands
-END:VEVENT
-BEGIN:VEVENT
-UID:idaho-improvathon-festival-event-2027-03-04@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270307
-SUMMARY:Idaho Improvathon Festival
-DESCRIPTION:Details: https://www.tcpimprov.org/improvathon
-LOCATION:Pocatello\, ID
-END:VEVENT
-BEGIN:VEVENT
-UID:fik-festiwal-event-2027-03-05@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270308
-SUMMARY:FIK Festiwal
-DESCRIPTION:Details: https://fikfestiwal.pl/
-LOCATION:Warsaw\, Poland
-END:VEVENT
-BEGIN:VEVENT
-UID:torn-hamburg-impro-festival-event-2027-03-11@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270315
-SUMMARY:TÖRN Improfestival
-DESCRIPTION:Details: https://improfestival-hamburg.de/
-LOCATION:Hamburg\, Germany
-END:VEVENT
-BEGIN:VEVENT
-UID:playground-comedy-festival-event-2027-03-12@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270405
-SUMMARY:PlayGround Comedy Festival
-DESCRIPTION:Details: https://playground-sf.org/comedyfestival/
-LOCATION:San Francisco\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:third-coast-improv-fest-deadline-2027-01-10@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Deadline: Third Coast Improv Fest
-DESCRIPTION:Submissions close for Third Coast Improv Fest. Details: https:
- //www.thirdcoastimprovfest.com/
-LOCATION:Nashville\, Tennessee
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Third Coast Improv Fest
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:third-coast-improv-fest-event-2027-03-18@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270322
-SUMMARY:Third Coast Improv Fest
-DESCRIPTION:Details: https://www.thirdcoastimprovfest.com/
-LOCATION:Nashville\, Tennessee
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nestival-festival-deadline-2027-01-08@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Deadline: The Nestival Festival
-DESCRIPTION:Submissions close for The Nestival Festival. Details: https://
- thenestival.com/
-LOCATION:Columbus\, OH
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: The Nestival Festival
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:the-nestival-festival-event-2027-03-25@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270405
-SUMMARY:The Nestival Festival
-DESCRIPTION:Details: https://thenestival.com/
-LOCATION:Columbus\, OH
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-indie-comedy-festival-deadline-2027-01-31@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Deadline: Dallas Indie Comedy Festival
-DESCRIPTION:Submissions close for Dallas Indie Comedy Festival (fee $20-$3
- 0). Details: https://www.dallasindiecomedyfest.com/
-LOCATION:Dallas\, TX
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Dallas Indie Comedy Festival
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-indie-comedy-festival-event-2027-04-08@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270408
-DTEND;VALUE=DATE:20270412
-SUMMARY:Dallas Indie Comedy Festival
-DESCRIPTION:Details: https://www.dallasindiecomedyfest.com/
-LOCATION:Dallas\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:narrativa-improv-fest-event-2027-04-08@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270408
-DTEND;VALUE=DATE:20270412
-SUMMARY:Narrativa Improv Fest
-DESCRIPTION:Details: https://www.narrativaimprovfest.com/
-LOCATION:Valencia\, Spain
-END:VEVENT
-BEGIN:VEVENT
-UID:impro-improfestival-berlin-event-2027-04-12@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270412
-DTEND;VALUE=DATE:20270419
-SUMMARY:IMPRO - Internationales Improfestival Berlin
-DESCRIPTION:Details: http://www.improfestival.de
-LOCATION:Berlin\, Germany
-END:VEVENT
-BEGIN:VEVENT
-UID:northwest-improv-fest-event-2027-04-15@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270418
-SUMMARY:Northwest Improv Fest
-DESCRIPTION:Details: https://nwimprovfest.com/
-LOCATION:Spokane\, WA
-END:VEVENT
-BEGIN:VEVENT
-UID:hi-desert-comedy-campout-deadline-2027-01-01@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Deadline: Hi-Desert Comedy Campout
-DESCRIPTION:Submissions close for Hi-Desert Comedy Campout. Details: https
- ://www.desertcomedycampout.com/
-LOCATION:Wonder Valley\, CA
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Hi-Desert Comedy Campout
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hi-desert-comedy-campout-event-2027-04-16@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270418
-SUMMARY:Hi-Desert Comedy Campout
-DESCRIPTION:Details: https://www.desertcomedycampout.com/
-LOCATION:Wonder Valley\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:mobile-improv-comedy-carnival-deadline-2026-12-31@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Mobile Improv Comedy Carnival
-DESCRIPTION:Submissions close for Mobile Improv Comedy Carnival. Details: 
- https://improvcarnival.org
-LOCATION:Mobile\, AL
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Mobile Improv Comedy Carnival
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mobile-improv-comedy-carnival-event-2027-04-16@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270416
-DTEND;VALUE=DATE:20270418
-SUMMARY:Mobile Improv Comedy Carnival
-DESCRIPTION:Details: https://improvcarnival.org
-LOCATION:Mobile\, AL
-END:VEVENT
-BEGIN:VEVENT
-UID:auckland-improv-festival-event-2027-04-17@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270425
-SUMMARY:Auckland Improv Festival
-DESCRIPTION:Details: https://www.aucklandimprovfestival.com
-LOCATION:Auckland\, New Zealand
-END:VEVENT
-BEGIN:VEVENT
-UID:fest-of-fools-deadline-2027-01-12@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Deadline: Fest of Fools
-DESCRIPTION:Submissions close for Fest of Fools. Details: https://www.jack
- alopetheater.com/fof
-LOCATION:Tulsa\, OK
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Fest of Fools
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fest-of-fools-event-2027-04-22@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270426
-SUMMARY:Fest of Fools
-DESCRIPTION:Details: https://www.jackalopetheater.com/fof
-LOCATION:Tulsa\, OK
-END:VEVENT
-BEGIN:VEVENT
-UID:festig-granada-event-2027-04-22@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270426
-SUMMARY:FESTIG - Festival de Improvisacion de Granada
-DESCRIPTION:Details: https://festig.es/
-LOCATION:Granada\, Spain
-END:VEVENT
-BEGIN:VEVENT
-UID:festival-dimpro-de-quebec-event-2027-04-22@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270422
-DTEND;VALUE=DATE:20270503
-SUMMARY:Festival d'Impro de Québec
-DESCRIPTION:Details: https://festivaldimprodequebec.com/
-LOCATION:Quebec City\, QC\, Canada
-END:VEVENT
-BEGIN:VEVENT
-UID:vietnam-improv-festival-event-2027-04-24@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270503
-SUMMARY:Vietnam Improv Festival
-DESCRIPTION:Details: https://www.improv.vn/festival/
-LOCATION:Hanoi\, Vietnam
-END:VEVENT
-BEGIN:VEVENT
-UID:liverpool-improvisation-festival-event-2027-05-06@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270506
-DTEND;VALUE=DATE:20270510
-SUMMARY:Liverpool Improvisation Festival
-DESCRIPTION:Details: https://www.liverpoolimprovfestival.com/
-LOCATION:Liverpool\, United Kingdom
-END:VEVENT
-BEGIN:VEVENT
-UID:xl-festival-deadline-2027-01-15@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Deadline: XL Festival
-DESCRIPTION:Submissions close for XL Festival (fee $25-$40). Details: http
- s://www.happyvalleyimprov.com/xlfest.html
-LOCATION:State College\, PA
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: XL Festival
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:xl-festival-event-2027-05-20@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270524
-SUMMARY:XL Festival
-DESCRIPTION:Details: https://www.happyvalleyimprov.com/xlfest.html
-LOCATION:State College\, PA
-END:VEVENT
-BEGIN:VEVENT
-UID:unscripted-shakespeare-festival-event-2027-05-24@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270531
-SUMMARY:UnScripted Shakespeare Festival
-DESCRIPTION:Details: https://www.thornandpetalstick.com/festival
-LOCATION:New York\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:helsinki-international-festival-of-improvisation-event-2027-05-26@come
- dy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270526
-DTEND;VALUE=DATE:20270530
-SUMMARY:Helsinki International Festival of Improvisation (HiFi)
-DESCRIPTION:Details: https://www.improhelsinki.com/festival/
-LOCATION:Helsinki\, Finland
-END:VEVENT
-BEGIN:VEVENT
-UID:321-mainz-event-2027-05-27@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270527
-DTEND;VALUE=DATE:20270530
-SUMMARY:321 Mainz
-DESCRIPTION:Details: https://321mainzimprofestival.de/
-LOCATION:Mainz\, Germany
-END:VEVENT
-BEGIN:VEVENT
-UID:london-improv-festival-deadline-2027-01-10@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Deadline: The London Improv Festival
-DESCRIPTION:Submissions close for The London Improv Festival. Details: htt
- ps://www.thelondonimprovfestival.com/
-LOCATION:London\, United Kingdom
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: The London Improv Festival
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:london-improv-festival-event-2027-05-27@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270527
-DTEND;VALUE=DATE:20270531
-SUMMARY:The London Improv Festival
-DESCRIPTION:Details: https://www.thelondonimprovfestival.com/
-LOCATION:London\, United Kingdom
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-improv-theater-and-creative-arts-athens-event-2027-06-01@comedy
- -stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270608
-SUMMARY:I.TH.A.C.A. - Improv\, Theater and Creative Arts in Athens
-DESCRIPTION:Details: https://www.improsynthesis.com/festival
-LOCATION:Athens\, Greece
-END:VEVENT
-BEGIN:VEVENT
-UID:twin-cities-improv-festival-event-2027-06-10@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270610
-DTEND;VALUE=DATE:20270614
-SUMMARY:Twin Cities Improv Festival
-DESCRIPTION:Details: https://twincitiesimprovfestival.wordpress.com/
-LOCATION:Minneapolis\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:yes-ann-improv-fest-deadline-2027-06-20@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270620
-DTEND;VALUE=DATE:20270621
-SUMMARY:Deadline: Yes\, Ann Improv Fest
-DESCRIPTION:Submissions close for Yes\, Ann Improv Fest. Details: https://
- www.yesannfest.com
-LOCATION:Ann Arbor\, MI
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Yes\, Ann Improv Fest
-TRIGGER:-P3D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:yes-ann-improv-fest-event-2027-06-23@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270623
-DTEND;VALUE=DATE:20270627
-SUMMARY:Yes\, Ann Improv Fest
-DESCRIPTION:Details: https://www.yesannfest.com
-LOCATION:Ann Arbor\, MI
-END:VEVENT
-BEGIN:VEVENT
-UID:midsummer-comedy-fest-event-2027-06-30@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270705
-SUMMARY:Midsummer Comedy Fest
-DESCRIPTION:Details: https://www.midsummercomedyfest.com/
-LOCATION:Stockholm\, Sweden
-END:VEVENT
-BEGIN:VEVENT
-UID:irreverente-lisbon-international-improv-festival-event-2027-07-21@come
- dy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270721
-DTEND;VALUE=DATE:20270726
-SUMMARY:Irreverente - Lisbon International Improv Festival
-DESCRIPTION:Details: https://www.irreverentefest.com/
-LOCATION:Lisbon\, Portugal
-END:VEVENT
-BEGIN:VEVENT
-UID:brisbane-improv-festival-event-2027-07-23@comedy-stuff
-DTSTAMP:20261225T174934Z
-DTSTART;VALUE=DATE:20270723
-DTEND;VALUE=DATE:20270801
-SUMMARY:Brisbane Improv Festival
-DESCRIPTION:Details: https://www.brisbaneimprovfestival.com/
-LOCATION:Brisbane\, Australia
-END:VEVENT
-BEGIN:VEVENT
 UID:desi-comedy-fest-event-2027-01-15@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270120
 SUMMARY:Desi Comedy Fest
@@ -516,8 +25,17 @@ DESCRIPTION:Details: https://www.desicomedyfest.com/
 LOCATION:San Francisco\, CA
 END:VEVENT
 BEGIN:VEVENT
+UID:wasatch-improv-festival-event-2027-01-21@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Wasatch Improv Festival
+DESCRIPTION:Details: https://www.wasatchimprov.com/
+LOCATION:West Jordan\, UT
+END:VEVENT
+BEGIN:VEVENT
 UID:tucson-fringe-festival-event-2027-01-28@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Tucson Fringe Festival
@@ -525,8 +43,17 @@ DESCRIPTION:Details: https://www.tucsonfringe.org/
 LOCATION:Tucson\, AZ
 END:VEVENT
 BEGIN:VEVENT
+UID:idaho-improvathon-event-2027-03-04@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:Idaho Improvathon⁠
+DESCRIPTION:Details: https://www.tcpimprov.org/improvathon
+LOCATION:Pocatello\, ID
+END:VEVENT
+BEGIN:VEVENT
 UID:gilda-s-laughfest-event-2027-03-10@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270315
 SUMMARY:Gilda's LaughFest
@@ -535,7 +62,7 @@ LOCATION:Grand Rapids\, MI
 END:VEVENT
 BEGIN:VEVENT
 UID:asheville-fringe-arts-festival-event-2027-03-18@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270322
 SUMMARY:Asheville Fringe Arts Festival
@@ -543,8 +70,17 @@ DESCRIPTION:Details: https://www.ashevillefringe.org/
 LOCATION:Asheville\, NC
 END:VEVENT
 BEGIN:VEVENT
+UID:third-coast-improv-fest-event-2027-03-18@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Third Coast Improv Fest
+DESCRIPTION:Details: https://www.thirdcoastimprovfest.com/
+LOCATION:Nashville\, TN
+END:VEVENT
+BEGIN:VEVENT
 UID:dc-sketchfest-event-2027-03-31@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270404
 SUMMARY:DC Sketchfest
@@ -553,7 +89,7 @@ LOCATION:Washington\, DC
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-fringe-fest-event-2027-04-01@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270412
 SUMMARY:Louisville Fringe Fest
@@ -562,7 +98,7 @@ LOCATION:Louisville\, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-improv-festival-deadline-2027-01-25@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Deadline: Hartford Improv Festival
@@ -577,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-improv-festival-event-2027-04-01@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270405
 SUMMARY:Hartford Improv Festival
@@ -586,7 +122,7 @@ LOCATION:Hartford\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc-comedy-festival-event-2027-04-07@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270411
 SUMMARY:DC Comedy Festival
@@ -594,8 +130,32 @@ DESCRIPTION:Details: https://dccomedyfestival.com/
 LOCATION:Washington\, DC
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-indie-comedy-festival-deadline-2027-01-31@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Dallas Indie Comedy Festival
+DESCRIPTION:Submissions close for Dallas Indie Comedy Festival (fee $20-$3
+ 0). Details: https://www.dallasindiecomedyfest.com/
+LOCATION:Dallas\, TX
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Dallas Indie Comedy Festival
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-indie-comedy-festival-event-2027-04-08@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Dallas Indie Comedy Festival
+DESCRIPTION:Details: https://www.dallasindiecomedyfest.com/
+LOCATION:Dallas\, TX
+END:VEVENT
+BEGIN:VEVENT
 UID:fertile-ground-festival-of-new-works-deadline-2027-01-05@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Fertile Ground Festival of New Works
@@ -610,7 +170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fertile-ground-festival-of-new-works-event-2027-04-09@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270426
 SUMMARY:Fertile Ground Festival of New Works
@@ -618,8 +178,17 @@ DESCRIPTION:Details: https://fertilegroundpdx.org/
 LOCATION:Portland\, OR
 END:VEVENT
 BEGIN:VEVENT
+UID:northwest-improv-fest-event-2027-04-15@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Northwest Improv Fest
+DESCRIPTION:Details: https://www.nwimprovfest.com/
+LOCATION:Spokane\, WA
+END:VEVENT
+BEGIN:VEVENT
 UID:charm-city-fringe-festival-deadline-2027-01-01@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: Charm City Fringe Festival
@@ -634,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:charm-city-fringe-festival-event-2027-04-16@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270426
 SUMMARY:Charm City Fringe Festival
@@ -643,7 +212,7 @@ LOCATION:Baltimore\, MD
 END:VEVENT
 BEGIN:VEVENT
 UID:athens-comedy-fest-deadline-2027-01-10@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Athens Comedy Fest
@@ -658,7 +227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:athens-comedy-fest-event-2027-04-30@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270502
 SUMMARY:Athens Comedy Fest
@@ -668,7 +237,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:the-orlando-international-fringe-theatre-festival-event-2027-05-18@com
  edy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270601
 SUMMARY:The Orlando International Fringe Theatre Festival
@@ -676,8 +245,66 @@ DESCRIPTION:Details: https://www.orlandofringe.org/
 LOCATION:Orlando\, FL
 END:VEVENT
 BEGIN:VEVENT
+UID:happy-valley-xl-improv-festival-deadline-2027-01-15@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Happy Valley XL Improv Festival
+DESCRIPTION:Submissions close for Happy Valley XL Improv Festival (fee $25
+ -$40). Details: https://www.happyvalleyimprov.com/xlfest.html
+LOCATION:State College\, PA
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Happy Valley XL Improv Festival
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:happy-valley-xl-improv-festival-event-2027-05-19@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270524
+SUMMARY:Happy Valley XL Improv Festival
+DESCRIPTION:Details: https://www.happyvalleyimprov.com/xlfest.html
+LOCATION:State College\, PA
+END:VEVENT
+BEGIN:VEVENT
+UID:the-unscripted-shakespeare-festival-event-2027-05-24@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270531
+SUMMARY:The UnScripted Shakespeare Festival
+DESCRIPTION:Details: https://www.thornandpetalstick.com/festival
+LOCATION:New York\, NY
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-state-improv-festival-deadline-2026-12-31@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Ocean State Improv Festival
+DESCRIPTION:Submissions close for Ocean State Improv Festival. Details: ht
+ tps://www.contemporarytheatercompany.com/ocean-state-improv-festival
+LOCATION:Wakefield\, RI
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Ocean State Improv Festival
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-state-improv-festival-event-2027-06-02@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270607
+SUMMARY:Ocean State Improv Festival
+DESCRIPTION:Details: https://www.contemporarytheatercompany.com/ocean-stat
+ e-improv-festival
+LOCATION:Wakefield\, RI
+END:VEVENT
+BEGIN:VEVENT
 UID:cincinnati-fringe-festival-event-2027-06-04@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270620
 SUMMARY:Cincinnati Fringe Festival
@@ -686,7 +313,7 @@ LOCATION:Cincinnati\, OH
 END:VEVENT
 BEGIN:VEVENT
 UID:fallout-fringe-festival-event-2027-06-05@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270628
 SUMMARY:Fallout Fringe Festival
@@ -694,8 +321,17 @@ DESCRIPTION:Details: https://www.falloutfringe.org/
 LOCATION:Las Vegas\, NV
 END:VEVENT
 BEGIN:VEVENT
+UID:2nd-best-comedy-fest-event-2027-06-09@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270613
+SUMMARY:2nd Best Comedy Fest
+DESCRIPTION:Details: https://2ndbestfest.com/
+LOCATION:Richmond\, VA
+END:VEVENT
+BEGIN:VEVENT
 UID:hollywood-fringe-festival-deadline-2027-04-15@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Deadline: Hollywood Fringe Festival
@@ -710,7 +346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hollywood-fringe-festival-event-2027-06-10@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270628
 SUMMARY:Hollywood Fringe Festival
@@ -719,7 +355,7 @@ LOCATION:Los Angeles\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:the-providence-fringe-festival-event-2027-07-18@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270801
 SUMMARY:The Providence Fringe Festival
@@ -727,8 +363,17 @@ DESCRIPTION:Details: https://fringepvd.org/
 LOCATION:Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
+UID:countdown-improv-festival-event-2027-08-04@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270809
+SUMMARY:Countdown Improv Festival
+DESCRIPTION:Details: https://countdownimprovfestival.com/
+LOCATION:Tampa\, FL
+END:VEVENT
+BEGIN:VEVENT
 UID:minnesota-fringe-festival-deadline-2027-02-15@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Minnesota Fringe Festival
@@ -743,7 +388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minnesota-fringe-festival-event-2027-08-05@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270816
 SUMMARY:Minnesota Fringe Festival
@@ -752,7 +397,7 @@ LOCATION:Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-comedy-film-festival-deadline-2027-06-30@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Deadline: Portland Comedy Film Festival
@@ -767,7 +412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-comedy-film-festival-event-2027-09-19@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:Portland Comedy Film Festival
@@ -776,7 +421,7 @@ LOCATION:Portland\, OR
 END:VEVENT
 BEGIN:VEVENT
 UID:all-the-laughs-atl-comedy-awards-deadline-2027-08-01@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Deadline: All The Laughs (ATL) Comedy Awards
@@ -791,7 +436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:all-the-laughs-atl-comedy-awards-event-2027-09-24@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270927
 SUMMARY:All The Laughs (ATL) Comedy Awards
@@ -799,8 +444,17 @@ DESCRIPTION:Details: https://www.allthelaughs.org/
 LOCATION:Atlanta\, GA
 END:VEVENT
 BEGIN:VEVENT
+UID:the-dramatic-improv-festival-event-2027-10-13@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271018
+SUMMARY:The Dramatic Improv Festival
+DESCRIPTION:Details: https://dramaticimprovfest.com/
+LOCATION:Chicago\, IL
+END:VEVENT
+BEGIN:VEVENT
 UID:laugh-after-dark-comedyfest-deadline-2027-06-30@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Deadline: Laugh After Dark ComedyFest
@@ -815,7 +469,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:laugh-after-dark-comedyfest-event-2027-10-26@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271029
 SUMMARY:Laugh After Dark ComedyFest
@@ -824,7 +478,7 @@ LOCATION:Las Vegas\, NV
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-comedy-festival-event-2027-11-05@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271115
 SUMMARY:New York Comedy Festival
@@ -832,8 +486,36 @@ DESCRIPTION:Details: https://nycomedyfestival.com/
 LOCATION:New York\, NY
 END:VEVENT
 BEGIN:VEVENT
+UID:montclair-comedy-festival-event-2027-11-11@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271122
+SUMMARY:Montclair Comedy Festival
+DESCRIPTION:Details: https://montclaircomedyfestival.org/
+LOCATION:Montclair\, NJ
+END:VEVENT
+BEGIN:VEVENT
+UID:steelstacks-2027-event-2027-01-22@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:SteelStacks Improv Comedy Festival
+DESCRIPTION:Details: https://www.artsquest.org/festivals/more-festivals-an
+ d-experiences/steelstacks-improv-comedy-festival/
+LOCATION:Bethlehem\, PA
+END:VEVENT
+BEGIN:VEVENT
+UID:edinburgh-2027-event-2027-02-04@comedy-stuff
+DTSTAMP:20261226T165257Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Edinburgh International Improv Festival
+DESCRIPTION:Details: https://www.edimprovfest.com/apply
+LOCATION:Edinburgh\, Scotland\, UK
+END:VEVENT
+BEGIN:VEVENT
 UID:comedy-film-fest-2027-deadline-2027-01-31@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: The Comedy Film Festival
@@ -848,7 +530,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:comedy-film-fest-2027-deadline-2027-03-05@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Deadline: The Comedy Film Festival
@@ -863,7 +545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:comedy-film-fest-2027-event-2027-05-14@comedy-stuff
-DTSTAMP:20261225T174934Z
+DTSTAMP:20261226T165257Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270517
 SUMMARY:The Comedy Film Festival
